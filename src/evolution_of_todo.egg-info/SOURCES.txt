@@ -1,0 +1,17 @@
+README.md
+pyproject.toml
+src/exceptions.py
+src/main.py
+src/cli/interactive.py
+src/cli/main.py
+src/evolution_of_todo.egg-info/PKG-INFO
+src/evolution_of_todo.egg-info/SOURCES.txt
+src/evolution_of_todo.egg-info/dependency_links.txt
+src/evolution_of_todo.egg-info/entry_points.txt
+src/evolution_of_todo.egg-info/requires.txt
+src/evolution_of_todo.egg-info/top_level.txt
+src/lib/file_storage.py
+src/lib/short_id_storage.py
+src/lib/storage.py
+src/models/task.py
+src/services/task_service.py

@@ -1,0 +1,3 @@
+[console_scripts]
+evolution-of-todo = src.main:run
+todo = src.cli.main:main
